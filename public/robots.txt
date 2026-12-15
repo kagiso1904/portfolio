@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /studio
+Sitemap: https://kagiso-portfolio-beyond-code.vercel.app/sitemap.xml

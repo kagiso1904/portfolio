@@ -11,7 +11,48 @@ projects:[
 ]}
 export const translations={
 en:{navAbout:'About',navWork:'Work',navStack:'Stack',navLab:'Lab',navCareer:'Career',navContact:'Contact',navStudio:'Studio',status:'INDEPENDENT DEVELOPER',eyebrow:'DESIGN THINKING × SOFTWARE ENGINEERING',heroA:'Beyond',heroB:'the code.',intro:"I'm Kagiso Mathabathe. I turn complex ideas into useful digital experiences.",explore:'Explore my work',scroll:'SCROLL TO EXPLORE',aboutK:'01 / THE PERSON',aboutTitle:'Curiosity is my engine.',aboutBody:'I approach software as a way to solve real problems, connect people and make everyday processes simpler.',storyK:'02 / MY PROCESS',workK:'03 / SELECTED WORK',workTitle:'Ideas made tangible.',stackK:'04 / TECHNOLOGY',stackTitle:'Tools are just the beginning.',labK:'05 / ENGINEERING LAB',labTitle:'Think. Test. Iterate.',careerK:'06 / BACKGROUND',careerTitle:'Always learning.',contactK:'07 / NEXT CHAPTER',contactTitle:"Let's make it matter.",contactBody:'Have a project, opportunity or idea? I would love to hear about it.',name:'Your name',email:'Email address',message:'Your idea',send:'Send enquiry',mode:'Recruiter mode',download:'Download CV',book:'Book a conversation',project:'Explore project',theme:'Appearance',language:'Language'},
-af:{navAbout:'Oor my',navWork:'Projekte',navStack:'Tegnologie',navLab:'Laboratorium',navCareer:'Loopbaan',navContact:'Kontak',navStudio:'Redigeerder',status:'ONAFHANKLIKE ONTWIKKELAAR',eyebrow:'ONTWERPDENKE × SAGTEWARE-INGENIEURSWESE',heroA:'Meer as',heroB:'net kode.',intro:'Ek is Kagiso Mathabathe. Ek verander ingewikkelde idees in nuttige digitale ervarings.',explore:'Verken my werk',scroll:'ROL OM TE VERKEN',aboutK:'01 / DIE PERSOON',aboutTitle:'Nuuskierigheid dryf my.',aboutBody:'Ek sien sagteware as ’n manier om werklike probleme op te los en mense te verbind.',storyK:'02 / MY PROSES',workK:'03 / PROJEKTE',workTitle:'Idees word werklikheid.',stackK:'04 / TEGNOLOGIE',stackTitle:'Gereedskap is net die begin.',labK:'05 / INGENIEURS-LABORATORIUM',labTitle:'Dink. Toets. Verbeter.',careerK:'06 / AGTERGROND',careerTitle:'Altyd aan die leer.',contactK:'07 / VOLGENDE HOOFSTUK',contactTitle:'Kom ons skep iets.',contactBody:'Het jy ’n projek, geleentheid of idee? Ek hoor graag van jou.',name:'Jou naam',email:'E-posadres',message:'Jou idee',send:'Stuur navraag',mode:'Werwer-aansig',download:'Laai CV af',book:'Bespreek ’n gesprek',project:'Bekyk projek',theme:'Voorkoms',language:'Taal'}
+af:{navAbout:'Oor my',navWork:'Projekte',navStack:'Tegnologie',navLab:'Laboratorium',navCareer:'Loopbaan',navContact:'Kontak',navStudio:'Redigeerder',status:'ONAFHANKLIKE ONTWIKKELAAR',eyebrow:'ONTWERPDENKE × SAGTEWARE-INGENIEURSWESE',heroA:'Meer as',heroB:'net kode.',intro:'Ek is Kagiso Mathabathe. Ek verander ingewikkelde idees in nuttige digitale ervarings.',explore:'Verken my werk',scroll:'ROL OM TE VERKEN',aboutK:'01 / DIE PERSOON',aboutTitle:'Nuuskierigheid dryf my.',aboutBody:'Ek sien sagteware as ’n manier om werklike probleme op te los en mense te verbind.',storyK:'02 / MY PROSES',workK:'03 / PROJEKTE',workTitle:'Idees word werklikheid.',stackK:'04 / TEGNOLOGIE',stackTitle:'Gereedskap is net die begin.',labK:'05 / INGENIEURS-LABORATORIUM',labTitle:'Dink. Toets. Verbeter.',careerK:'06 / AGTERGROND',careerTitle:'Altyd aan die leer.',contactK:'07 / VOLGENDE HOOFSTUK',contactTitle:'Kom ons skep iets.',contactBody:'Het jy ’n projek, geleentheid of idee? Ek hoor graag van jou.',name:'Jou naam',email:'E-posadres',message:'Jou idee',send:'Stuur navraag',mode:'Werwer-aansig',download:'Laai CV af',book:'Bespreek ’n gesprek',project:'Bekyk projek',theme:'Voorkoms',language:'Taal'},
+tn:{
+  "navAbout": "Ka nna",
+  "navWork": "Diporojeke",
+  "navStack": "Thekenoloji",
+  "navLab": "Laboratori",
+  "navCareer": "Tiro",
+  "navContact": "Ikgolaganye",
+  "navStudio": "Setudio",
+  "status": "MOTLHABOLODI YO O IKEMETSENG",
+  "eyebrow": "KAKANYO YA MORALO × BOENJENERE JWA SOFOTEWERE",
+  "heroA": "Go feta",
+  "heroB": "khoutu.",
+  "intro": "Ke Kagiso Mathabathe. Ke fetola megopolo e e raraaneng go nna maitemogelo a dijitale a a mosola.",
+  "explore": "Sekaseka tiro ya me",
+  "scroll": "TSAMAELA KWA TLASE",
+  "aboutK": "01 / MOTHO",
+  "aboutTitle": "Ke tlhotlhelediwa ke keletso ya go itse.",
+  "aboutBody": "Ke dirisa sofotewere go rarabolola mathata le go golaganya batho.",
+  "storyK": "02 / MOKGWA WA ME",
+  "workK": "03 / DIPOROJEKE",
+  "workTitle": "Megopolo e nna nnete.",
+  "stackK": "04 / THEKENOLOJI",
+  "stackTitle": "Didirisiwa ke tshimologo fela.",
+  "labK": "05 / LABORATORI",
+  "labTitle": "Akanya. Leka. Tokafatsa.",
+  "careerK": "06 / LEMORAGO",
+  "careerTitle": "Ke nna ke ithuta.",
+  "contactK": "07 / KGAOLO E E LATELANG",
+  "contactTitle": "A re dire sengwe se se nang le mosola.",
+  "contactBody": "A o na le porojeke, tshono kgotsa mogopolo? Ke rata go utlwa ka wena.",
+  "name": "Leina la gago",
+  "email": "Aterese ya imeile",
+  "message": "Mogopolo wa gago",
+  "send": "Romela molaetsa",
+  "mode": "Tshedimosetso ya tiro",
+  "download": "Itseele CV",
+  "book": "Rulaganya puisano",
+  "project": "Sekaseka porojeke",
+  "theme": "Tebego",
+  "language": "Puo"
+}
 } as const
 export type Language=keyof typeof translations
 export function validateProfile(raw:unknown):raw is Profile{
